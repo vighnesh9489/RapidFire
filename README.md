@@ -62,7 +62,6 @@ Final Score: 10 / 12 (83% accuracy)
 Correct: 10  |  Wrong: 1  |  Timed Out: 1  |  Best Streak: 5
 ```
 
-> **Tip before submitting:** Once deployed, take screenshots on laptop and mobile, save one as `screenshot.png` in the repo root, and add `![Rapid Fire Screenshot](screenshot.png)` here.
 
 ## Project Structure
 
@@ -80,9 +79,4 @@ AscentLabs_RapidFire/
 └── README.md             # Project documentation & sample output
 ```
 
-## Deploying to GitHub Pages
 
-1. Push this project to a public GitHub repository named **`AscentLabs_RapidFire`**.
-2. Go to **Settings → Pages → Build and deployment**.
-3. Set **Source** to **Deploy from a branch**, select **`main`** and **`/ (root)`**, and click **Save**.
-4. Open `https://<your-username>.github.io/AscentLabs_RapidFire/` in a private window and on your phone to test.
